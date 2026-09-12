@@ -1,0 +1,45 @@
+{
+  "name": "@multi-indiegame/akashic-serve-extension-dock",
+  "version": "1.0.0",
+  "description": "akashic serve の画面で、Akashic 拡張ライブラリの操作盤を 1 か所に並べるためのドック",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "package.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "clean": "rimraf ./lib",
+    "build": "npm run clean && tsc -p ./",
+    "format": "prettier --write .",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/multi-indiegame/akashic-serve-extension-dock.git"
+  },
+  "keywords": [
+    "akashic",
+    "akashic-serve",
+    "akashic-extension"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.9.6",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

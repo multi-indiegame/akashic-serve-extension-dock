@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "module": "node16",
+    "target": "ES2018",
+    "lib": ["ES2018", "DOM"],
+    "strict": true,
+    "declaration": true,
+    "sourceMap": true,
+    "removeComments": false,
+    "forceConsistentCasingInFileNames": true,
+    "types": [],
+    "outDir": "lib",
+    "rootDir": "src"
+  },
+  "include": ["src"]
+}
